@@ -1,0 +1,245 @@
+{
+  "model_source": "synthetic",
+  "trained_at": "2026-11-30T19:13:45",
+  "algorithm": "RandomForestClassifier",
+  "params": {
+    "n_estimators": 60,
+    "max_depth": 12,
+    "min_samples_leaf": 4
+  },
+  "sampling_hz": 50,
+  "window_samples": 150,
+  "n_features": 120,
+  "dataset": {
+    "windows": 3174,
+    "fall_windows": 672,
+    "adl_windows": 2502,
+    "subjects": 14,
+    "test_subjects": [
+      "SA01",
+      "SE02",
+      "SE04",
+      "SE05"
+    ],
+    "recordings": {
+      "adl": 234,
+      "fall": 168
+    }
+  },
+  "test": {
+    "accuracy": 0.9978,
+    "precision": 1.0,
+    "recall": 0.9896,
+    "f1": 0.9948,
+    "roc_auc": 0.996,
+    "confusion_matrix": {
+      "tn": 700,
+      "fp": 0,
+      "fn": 2,
+      "tp": 190
+    },
+    "global_threshold": {
+      "threshold": 0.5,
+      "sensitivity": 0.9896,
+      "specificity": 1.0,
+      "false_alarm_rate": 0.0
+    },
+    "personalized_threshold": {
+      "sensitivity": 0.8125,
+      "specificity": 1.0,
+      "false_alarm_rate": 0.0
+    }
+  },
+  "threshold_curve": [
+    {
+      "threshold": 0.1,
+      "precision": 0.852,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0471
+    },
+    {
+      "threshold": 0.15,
+      "precision": 0.8837,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0357
+    },
+    {
+      "threshold": 0.2,
+      "precision": 1.0,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.25,
+      "precision": 1.0,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.3,
+      "precision": 1.0,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.35,
+      "precision": 1.0,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.4,
+      "precision": 1.0,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.45,
+      "precision": 1.0,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.5,
+      "precision": 1.0,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.55,
+      "precision": 1.0,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.6,
+      "precision": 1.0,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.65,
+      "precision": 1.0,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.7,
+      "precision": 1.0,
+      "recall": 0.9896,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.75,
+      "precision": 1.0,
+      "recall": 0.9844,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.8,
+      "precision": 1.0,
+      "recall": 0.9844,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.85,
+      "precision": 1.0,
+      "recall": 0.9844,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.9,
+      "precision": 1.0,
+      "recall": 0.9844,
+      "false_alarm_rate": 0.0
+    },
+    {
+      "threshold": 0.95,
+      "precision": 1.0,
+      "recall": 0.9844,
+      "false_alarm_rate": 0.0
+    }
+  ],
+  "top_features": [
+    {
+      "name": "az_std",
+      "importance": 0.0989
+    },
+    {
+      "name": "az_rms",
+      "importance": 0.0868
+    },
+    {
+      "name": "az_range",
+      "importance": 0.0863
+    },
+    {
+      "name": "gmag_max",
+      "importance": 0.0815
+    },
+    {
+      "name": "gx_max_abs_jerk",
+      "importance": 0.063
+    },
+    {
+      "name": "gmag_std",
+      "importance": 0.0502
+    },
+    {
+      "name": "ax_max_abs_jerk",
+      "importance": 0.0494
+    },
+    {
+      "name": "ay_mean",
+      "importance": 0.0421
+    },
+    {
+      "name": "az_max_abs_jerk",
+      "importance": 0.0375
+    },
+    {
+      "name": "gx_max",
+      "importance": 0.0367
+    },
+    {
+      "name": "amag_max_abs_jerk",
+      "importance": 0.0359
+    },
+    {
+      "name": "gmag_max_abs_jerk",
+      "importance": 0.0348
+    },
+    {
+      "name": "gmag_range",
+      "importance": 0.0345
+    },
+    {
+      "name": "az_mean_cross_rate",
+      "importance": 0.0306
+    },
+    {
+      "name": "gmag_mean_cross_rate",
+      "importance": 0.0267
+    },
+    {
+      "name": "gx_range",
+      "importance": 0.0259
+    },
+    {
+      "name": "ay_max_abs_jerk",
+      "importance": 0.0193
+    },
+    {
+      "name": "amag_min",
+      "importance": 0.0176
+    },
+    {
+      "name": "az_max",
+      "importance": 0.015
+    },
+    {
+      "name": "ay_rms",
+      "importance": 0.0143
+    }
+  ]
+}

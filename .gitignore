@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+data/*.db
+# Regenerate with: python ml/make_synthetic_sisfall.py
+data/synthetic_sisfall/
+# Real SisFall dataset (download separately)
+SisFall_dataset/
+.claude/settings.local.json
+.env
+mobile/.env
+mobile/node_modules/
